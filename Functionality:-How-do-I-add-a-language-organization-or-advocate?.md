@@ -30,7 +30,7 @@ In addition to the names of the languages covered by the entry, we need to know 
 
 For *Creative Commons*, the macroscopic area would be `World-Wide`.
 
-## Entry Representative, Owner, or Custodian
+# Entry Representative, Owner, or Custodian
 
 In order to collaborate with the language organization or advocate to build up resources, we need contact and location information. We may contact them after the hackathon for permission to use their data or for further information when cataloging the data. 
 
