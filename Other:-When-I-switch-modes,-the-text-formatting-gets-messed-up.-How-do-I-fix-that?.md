@@ -1,0 +1,1 @@
+This happens when sections on the form are expanded when you go to another mode. Go back to the first mode and collapse all of the sections by clicking the `-` in the top right corner of each section or by unchecking and rechecking the `Collapse all fields` box at the top of the form. Then you can go to another mode.
