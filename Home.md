@@ -6,7 +6,7 @@ The goal of this hackathon is to document and collect data sources for the BigSc
 
 To get started, take a look at [the guide](https://github.com/bigscience-workshop/data_sourcing/blob/master/sourcing_sprint/guide.md) and [the form](http://23.251.145.180:8501/) to familiarize yourself with the questions and the kind of information you'll need to submit. You can explore the catalogue visualization in the form to get an idea of what resources have already been submitted and what kind of resources you'd like to submit. If you have questions, you can search the FAQ below or using the bar on the right, or post an issue to the GitHub. 
 
-To encourage participation and thank you for your efforts, we will have a leaderboard of contributors with T-shirt prizes for those who submit the most resources!
+To encourage participation and thank you for your efforts, we will have a leaderboard of contributors with T-shirt prizes for those who submit the most resources in each language!
 
 ## Frequently Asked Questions
 
