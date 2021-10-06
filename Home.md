@@ -11,10 +11,11 @@ For those looking for inspiration on what language resources to add to the catal
 Finally, to encourage participation and thank you for your efforts, we will have a leaderboard of contributors with T-shirt prizes for people who submit and validate the most resources in each language - we're looking forward to sending those all around the world at the end of the sprint 🌸🌏👕🌍🏆🌎🌸
 
 ## Frequently Asked Questions
-
-[Privacy Policy for the submitted User Information](https://github.com/bigscience-workshop/data_sourcing/wiki/Required-User-Information-and-Privacy-Policy)
+[Why build a catalogue?](https://github.com/bigscience-workshop/data_sourcing/wiki/Why-build-a-catalogue%3F-Why-not-make-a-dataset-directly%3F)
 
 [What languages are included in the catalogue?](https://github.com/bigscience-workshop/data_sourcing/wiki/What-languages-are-included-in-the-catalogue%3F)
+
+[Privacy Policy for the submitted User Information](https://github.com/bigscience-workshop/data_sourcing/wiki/Required-User-Information-and-Privacy-Policy)
 
 ### Categories
 
