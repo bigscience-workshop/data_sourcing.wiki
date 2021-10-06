@@ -10,6 +10,10 @@ For those looking for inspiration on what language resources to add to the catal
 
 Finally, to encourage participation and thank you for your efforts, we will have a leaderboard of contributors with T-shirt prizes for people who submit and validate the most resources in each language - we're looking forward to sending those all around the world at the end of the sprint 🌸🌏👕🌍🏆🌎🌸
 
+### Communication channels for the event
+
+We encourage all participants to ask questions, make suggestions, and report issues by submitting and reading through [GitHub issues](https://github.com/bigscience-workshop/data_sourcing/issues) for this repository. Before you submit a new issue or reply to an existing one, please read through our [Code of Conduct](https://docs.google.com/document/d/1EQk7rreycFOafnahL5Go50POxzZ5qocwWYPtCbGtP2M/).
+
 ## Frequently Asked Questions
 [Why build a catalogue?](https://github.com/bigscience-workshop/data_sourcing/wiki/Why-build-a-catalogue%3F-Why-not-make-a-dataset-directly%3F)
 
