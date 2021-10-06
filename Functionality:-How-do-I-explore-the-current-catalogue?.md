@@ -1,0 +1,3 @@
+To view a map of the current entries, select the `Explore the current catalogue` button in the left sidebar of the form. You can zoom in on the map to see the number of resources based on regions and countries. You can also restrict the shown resources based on resource category, language, the data custodian type, and whether the location is that of the data custodian or the data creators.
+
+You can also look at individual entries by going to the **View selected resources** section below the map. You can select specific entries, and restrict that search by location, to view descriptions of the resources.
