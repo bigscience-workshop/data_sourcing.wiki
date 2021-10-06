@@ -12,30 +12,30 @@ To encourage participation and thank you for your efforts, we will have a leader
 
 ### Categories
 
-[What are the types of resources I can add?]()
+[What are the types of resources I can add?](https://github.com/bigscience-workshop/data_sourcing/wiki/Categories:-What-are-the-types-of-resources-I-can-add%3F)
 
 [Primary source or language organization?](https://github.com/bigscience-workshop/data_sourcing/wiki/Categories:-Primary-source-or-language-organization%3F)
 
 ### Content
 
-[What's PII?]()
+[What's PII?](https://github.com/bigscience-workshop/data_sourcing/wiki/Content:-What's-PII%3F)
 
-[How do I find the license for my resource?]()
+[How do I find the license for my resource?](https://github.com/bigscience-workshop/data_sourcing/wiki/Content:-How-do-I-find-the-license-for-my-resource%3F)
 
 ### Functionality
 
-[How do I add a primary source?]()
+[How do I add a primary source?](https://github.com/bigscience-workshop/data_sourcing/wiki/Functionality:-How-do-I-add-a-primary-source%3F)
 
-[How do I add a processed dataset?]()
+[How do I add a processed dataset?](https://github.com/bigscience-workshop/data_sourcing/wiki/Functionality:-How-do-I-add-a-processed-dataset%3F)
 
-[How do I add a language organization or advocate?]()
+[How do I add a language organization or advocate?](https://github.com/bigscience-workshop/data_sourcing/wiki/Functionality:-How-do-I-add-a-language-organization-or-advocate%3F)
 
-[How do I explore the current catalogue?]()
+[How do I explore the current catalogue?](https://github.com/bigscience-workshop/data_sourcing/wiki/Functionality:-How-do-I-explore-the-current-catalogue%3F)
 
-[How do I validate an existing entry?]()
+[How do I validate an existing entry?](https://github.com/bigscience-workshop/data_sourcing/wiki/Functionality:-How-do-I-validate-an-existing-entry%3F)
 
 ### Other
 
-[What are the boxes with the pluses on the form for?]()
+[What are the boxes with the pluses on the form for?](https://github.com/bigscience-workshop/data_sourcing/wiki/Other:-What-are-the-boxes-with-the-pluses-on-the-form-for%3F)
 
-[When I switch modes, the text formatting gets messed up. How do I fix that?]()
+[When I switch modes, the text formatting gets messed up. How do I fix that?](https://github.com/bigscience-workshop/data_sourcing/wiki/Other:-When-I-switch-modes,-the-text-formatting-gets-messed-up.-How-do-I-fix-that%3F)
