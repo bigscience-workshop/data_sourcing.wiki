@@ -18,6 +18,10 @@ The BigScience effort chose to focus on the following languages and language gro
 
 We also welcome contributions of programming language data to test a large-scale model's ability to learn their distribution.
 
+If you choose, `African languages`, `Arabic`, or `Indic languages` for your entry, a further drop-down menu will also appear to allow you to select the specific language, language variety, or dialect: the full list can be found [here](https://github.com/bigscience-workshop/data_sourcing/blob/master/sourcing_sprint/resources/language_lists.json).
+
+We also recommend you add free text comments about the language variety whenever possible (for example, language variety information not covered by the above selection), as this will be helpful to navigate the catalogue!
+
 ### Other Languages
 
 If the language or one of the languages corresponding to your entry is absent from the above list, you can bring up a selection menu with a broader selection (all languages that have a `BCP-47` code) by checking the `Show other languages` box in the [**Languages and Locations** section of the form](http://bigscience.huggingface.co/data-catalogue-form/#entry-languages-and-locations)
