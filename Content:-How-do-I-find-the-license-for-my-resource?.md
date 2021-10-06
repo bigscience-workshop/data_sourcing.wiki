@@ -1,0 +1,3 @@
+Licenses help communicate data sharing permissions and responsibilities, but they can be difficult to track down. Github repos may include a tag for the license if the repo owner includes the license terms, but they may also be in READMEs or other documentation pages. Websites often have a `terms of use` link in the footer. Books may have copyright in the front pages.
+
+Whenever possible, try to find the license, but if it's taking too long to find while you're submitting entries, mark it unknown and we'll try to validate it or contact the custodian for confirmation.
