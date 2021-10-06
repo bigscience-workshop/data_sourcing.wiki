@@ -12,4 +12,30 @@ To encourage participation and thank you for your efforts, we will have a leader
 
 ### Categories
 
+[What are the types of resources I can add?]()
+
 [Primary source or language organization?](https://github.com/bigscience-workshop/data_sourcing/wiki/Categories:-Primary-source-or-language-organization%3F)
+
+### Content
+
+[What's PII?]()
+
+[How do I find the license for my resource?]()
+
+### Functionality
+
+[How do I add a primary source?]()
+
+[How do I add a processed dataset?]()
+
+[How do I add a language organization or advocate?]()
+
+[How do I explore the current catalogue?]()
+
+[How do I validate an existing entry?]()
+
+### Other
+
+[What are the boxes with the pluses on the form for?]()
+
+[When I switch modes, the text formatting gets messed up. How do I fix that?]()
