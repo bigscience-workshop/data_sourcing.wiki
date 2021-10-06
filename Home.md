@@ -12,6 +12,8 @@ Finally, to encourage participation and thank you for your efforts, we will have
 
 ## Frequently Asked Questions
 
+[Privacy Policy for the submitted User Information](https://github.com/bigscience-workshop/data_sourcing/wiki/Required-User-Information-and-Privacy-Policy)
+
 ### Categories
 
 [What are the types of resources I can add?](https://github.com/bigscience-workshop/data_sourcing/wiki/Categories:-What-are-the-types-of-resources-I-can-add%3F)
