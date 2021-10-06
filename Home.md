@@ -14,7 +14,7 @@ Finally, to encourage participation and thank you for your efforts, we will have
 
 [Privacy Policy for the submitted User Information](https://github.com/bigscience-workshop/data_sourcing/wiki/Required-User-Information-and-Privacy-Policy)
 
-[What languages are included in the Catalogue?](https://github.com/bigscience-workshop/data_sourcing/wiki/What-languages-are-included-in-the-catalogue%3F)
+[What languages are included in the catalogue?](https://github.com/bigscience-workshop/data_sourcing/wiki/What-languages-are-included-in-the-catalogue%3F)
 
 ### Categories
 
