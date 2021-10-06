@@ -1,6 +1,6 @@
 # Welcome to the BigScience🌸 Data Sourcing Hackathon!
 
-[BigScience](https://bigscience.huggingface.co/):cherry_blossom: is a year-long open scientific collaboration of 600 researchers from 50 countries and more than 250 institutions with the goal of creating a very large multilingual neural network language model trained on a very large multilingual text dataset (see [here](https://github.com/bigscience-workshop/data_sourcing/wiki/What-languages-are-included-in-the-catalogue%3F) for information about the language choices).
+[BigScience](https://bigscience.huggingface.co/):cherry_blossom: is a year-long open scientific collaboration of 600 researchers from 50 countries and more than 250 institutions who collaborate on creating a very large multilingual neural network language model trained on a very large multilingual text dataset (see [here](https://github.com/bigscience-workshop/data_sourcing/wiki/What-languages-are-included-in-the-catalogue%3F) for information about the language choices).
 
 The goal of this hackathon is to document and collect data sources for the BigScience:cherry_blossom: dataset. We are looking to gather a wide variety of resources that represent different kinds of language use: different regions 🌏🌍🌎, different contexts 🏫🏥🏠, and different audiences 🥼🍿📰. In order to collect as many examples of these variations as possible, we need to look for a variety of data types and formats such as books and formal publications, audio formats including radio and podcasts, and others, in addition to traditional web sources.
 
