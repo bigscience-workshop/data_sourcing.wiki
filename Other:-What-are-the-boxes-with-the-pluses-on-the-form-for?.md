@@ -1,0 +1,1 @@
+Those boxes are necessary for saving information across the modes in the Streamlit app. 
