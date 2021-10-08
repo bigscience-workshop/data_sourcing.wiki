@@ -12,7 +12,7 @@ Finally, to encourage participation and thank you for your efforts, we will have
 
 ### Get started in three easy steps!
 
-1. Propose a new language resource, pick one from the [precompiled list](https://docs.google.com/spreadsheets/d/1DNLAGz--qvLh-0qQ7pMPGiNeUMgp-fRgn-8mbLagC7U/), or grab a [HF dataset](datasets), check that it isn't yet in the [catalogue](https://bigscience.huggingface.co/data-catalogue)
+1. Propose a new language resource, pick one from the [precompiled list](https://docs.google.com/spreadsheets/d/1DNLAGz--qvLh-0qQ7pMPGiNeUMgp-fRgn-8mbLagC7U/), or grab a [HF dataset](datasets). Check whether it's already in the [catalogue](https://bigscience.huggingface.co/data-catalogue)
 2. Go to the [form](https://bigscience.huggingface.co/data-catalogue-form), fill it out with help from [this FAQ](https://github.com/bigscience-workshop/data_sourcing/wiki#frequently-asked-questions) and the [full guide](https://github.com/bigscience-workshop/data_sourcing/blob/master/sourcing_sprint/guide.md#guide-to-submitting-sources-to-the-bigscience-data-sourcing-hackathon).
 3. Don't forget to save your work! (After you press the button, the form will let you know if there's some information missing)
 
