@@ -2,10 +2,10 @@
 
 ## At a glance
 
-#### HF Dataset sprints
+#### HF Datasets sprint
 - Ready-to-use language datasets
 - Information about the datasets optional
-#### BigScience Catalogue sprints
+#### BigScience Catalogue sprint
 - Language resources (including datasets) annotated with additional information necessary for good data governance
     - languages and location of speakers
     - Owners and licensing, PII
