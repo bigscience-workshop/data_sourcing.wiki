@@ -16,6 +16,12 @@ Finally, to encourage participation and thank you for your efforts, we will have
 
 We encourage all participants to ask questions, make suggestions, and report issues by submitting and reading through [GitHub issues](https://github.com/bigscience-workshop/data_sourcing/issues) for this repository. Before you submit a new issue or reply to an existing one, please read through our [Code of Conduct](https://docs.google.com/document/d/1EQk7rreycFOafnahL5Go50POxzZ5qocwWYPtCbGtP2M/).
 
+### Get started in three easy steps!
+
+1. Propose a new language resource, pick one from the [precompiled list](https://docs.google.com/spreadsheets/d/1DNLAGz--qvLh-0qQ7pMPGiNeUMgp-fRgn-8mbLagC7U/), or grab a [HF dataset](datasets), check that it isn't yet in the [catalogue](https://bigscience.huggingface.co/data-catalogue)
+2. Go to the [form](https://bigscience.huggingface.co/data-catalogue-form), fill it out with help from [this FAQ](https://github.com/bigscience-workshop/data_sourcing/wiki#frequently-asked-questions) and the [full guide](https://github.com/bigscience-workshop/data_sourcing/blob/master/sourcing_sprint/guide.md#guide-to-submitting-sources-to-the-bigscience-data-sourcing-hackathon).
+3. Don't forget to save your work! (After you press the button, the form will let you know if there's some information missing)
+
 ## Frequently Asked Questions
 [Why build a catalogue?](https://github.com/bigscience-workshop/data_sourcing/wiki/Why-build-a-catalogue%3F-Why-not-make-a-dataset-directly%3F)
 
