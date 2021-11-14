@@ -3,7 +3,7 @@ While the catalogue is being built as part of the [BigScience](https://bigscienc
 ### BigScience Languages
 
 The BigScience effort chose to focus on the following languages and language group based on a combination for demographic and geographic coverage and availability and first-hand knowledge of BigScience participants. We especially invite contributions for entries corresponding to the following language groups:
-- African Languages of the Niger-Congo family, ingluding *e.g.* Swahili and other Bantu languages
+- African Languages of the Niger-Congo family, including *e.g.* Swahili and other Bantu languages
 - Arabic
 - Basque
 - Catalan
